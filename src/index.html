@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102122">
+  <title>معمل JavaScript</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/guide.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="top"><div class="shell bar">
+    <a class="brand" href="#home"><bdi class="brand-icon">JS</bdi><strong>معمل <bdi>JavaScript</bdi></strong></a>
+    <div class="header-tools"><nav id="menu" aria-label="التنقل"></nav>
+      <button type="button" class="btn ghost small" id="theme-button" aria-pressed="false">الوضع الليلي</button>
+    </div>
+  </div></header>
+  <main id="app" class="shell"><p role="status">جاري تحميل الكورس…</p></main>
+  <footer class="shell footer">الفيديوهات من قناة أسامة الزيرو. مذكرات وتدريبات المنصة مكتوبة خصيصًا للمراجعة. <a href="https://elzero.org/courses/javascript-bootcamp" target="_blank" rel="noopener">صفحة الكورس الأصلية</a></footer>
+  <aside id="guide" class="guide" aria-label="مساعد أحمد">
+    <div class="guide-path" aria-hidden="true"><span id="walker"><span></span></span></div>
+    <div class="guide-card" id="guide-card">
+      <p id="guide-hint" aria-live="polite" aria-atomic="true">أنا أحمد. قف على أي جزء وأنا أشرحلك.</p>
+      <button type="button" class="btn ghost small" id="guide-voice" aria-pressed="false">شغّل الصوت</button>
+    </div>
+    <button type="button" class="btn small" id="guide-toggle" aria-controls="guide-card" aria-expanded="true">إخفاء المساعد</button>
+  </aside>
+</body>
+</html>
